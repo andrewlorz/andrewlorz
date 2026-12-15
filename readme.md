@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://www.linkedin.com/in/andrewlor/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/CompTIA-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" />
+<a href="https://www.credly.com/badges/2d6d91ff-1bb2-4df6-b86a-3e74043b21ed"><img src="https://img.shields.io/badge/CompTIA-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" /></a>
 <img src="https://img.shields.io/badge/CompTIA-Network%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Network+" />
 </p>
 </div>
