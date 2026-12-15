@@ -30,6 +30,6 @@
 | **Cybersecurity & Networking** | CompTIA Security+, CompTIA Network+, Cisco CCST Cybersecurity, Cisco CCST Networking, ITS Network Security, ITS Networking |
 | **Development & CAD** | ITS Certiport Python, Autodesk Certified User: Fusion |
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;sub&gt;English (Native) · Spanish (Full Professional) · Hollywood, FL&lt;/sub&gt;
-&lt;/div&gt;
+<div align="center">
+<sub>English (Native) · Spanish (Full Professional) · Hollywood, FL</sub>
+</div>
