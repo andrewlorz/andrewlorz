@@ -5,11 +5,9 @@
 <p>
 <a href="https://www.linkedin.com/in/andrewlor/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.credly.com/badges/2d6d91ff-1bb2-4df6-b86a-3e74043b21ed"><img src="https://img.shields.io/badge/CompTIA-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" /></a>
-<img src="https://img.shields.io/badge/CompTIA-Network%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Network+" />
+<a href="https://www.credly.com/badges/f73ac44a-e6ec-4a90-806e-6ed7dde6645f/public_url"><img src="https://img.shields.io/badge/CompTIA-Network%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Network+" /></a>
 </p>
 </div>
-
-### [CompTIA Security+](https://www.credly.com/badges/f73ac44a-e6ec-4a90-806e-6ed7dde6645f/public_url)
 
 > [!NOTE]
 > High school sophomore (Nova High School '28) with 5 years in cybersecurity, 2+ years of hands-on Linux penetration testing, and a daily workflow in **VS Code on Linux**.
