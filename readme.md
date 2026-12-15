@@ -9,6 +9,8 @@
 </p>
 </div>
 
+### [CompTIA Security+](https://www.credly.com/badges/f73ac44a-e6ec-4a90-806e-6ed7dde6645f/public_url)
+
 > [!NOTE]
 > High school sophomore (Nova High School '28) with 5 years in cybersecurity, 2+ years of hands-on Linux penetration testing, and a daily workflow in **VS Code on Linux**.
 >
