@@ -10,7 +10,7 @@
 </div>
 
 > [!NOTE]
-> High school sophomore (Nova High School '28) with 5 years in cybersecurity, 2+ years of hands-on Linux penetration testing, and a daily workflow in **VS Code on Linux**.
+> High school junior (Nova High School CO '28) with 5 years in cybersecurity, 2+ years of hands-on Linux penetration testing, and a daily workflow in **VS Code on Linux**.
 >
 > Currently pursuing **CompTIA PenTest+** while building **Lua** scripts and custom GUIs in **Roblox Studio**.
 
