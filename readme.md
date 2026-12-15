@@ -1,13 +1,13 @@
-&lt;div align=&quot;center&quot;&gt;
-&lt;h1&gt;Andrew Lorzeille&lt;/h1&gt;
-&lt;h3&gt;Cybersecurity &amp; Linux Enthusiast · CompTIA Security+ &amp; Network+ · U.S. Naval Sea Cadet (PO2)&lt;/h3&gt;
+<div align="center">
+<h1>Andrew Lorzeille</h1>
+<h3>Cybersecurity & Linux Enthusiast · CompTIA Security+ & Network+ · U.S. Naval Sea Cadet (PO2)</h3>
 
-&lt;p&gt;
-  &lt;a href=&quot;https://www.linkedin.com/in/andrewlor/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&quot; alt=&quot;LinkedIn&quot; /&gt;&lt;/a&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/CompTIA-Security%2B-FF0000?style=for-the-badge&amp;logo=comptia&amp;logoColor=white&quot; alt=&quot;CompTIA Security+&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/CompTIA-Network%2B-FF0000?style=for-the-badge&amp;logo=comptia&amp;logoColor=white&quot; alt=&quot;CompTIA Network+&quot; /&gt;
-&lt;/p&gt;
-&lt;/div&gt;
+<p>
+<a href="https://www.linkedin.com/in/andrewlor/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/CompTIA-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" />
+<img src="https://img.shields.io/badge/CompTIA-Network%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Network+" />
+</p>
+</div>
 
 > [!NOTE]
 > High school sophomore (Nova High School '28) with 5 years in cybersecurity, 2+ years of hands-on Linux penetration testing, and a daily workflow in **VS Code on Linux**.
